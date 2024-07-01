@@ -1,4 +1,3 @@
----
 #### About [Basic-React-Light-Dark-Mode-Switcher](https://github.com/rishibharadwajsai/Basic-React-Light-Dark-Mode-Switcher)
 This wiki is maintained for Basic-React-Light-Dark-Mode-Switcher, showcasing its components, usage guidelines, and more.
 
